@@ -3,3 +3,4 @@
 str="revathi"
 
 print(str[::-1])
+print("sweety")
